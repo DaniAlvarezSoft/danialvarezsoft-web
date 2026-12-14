@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.danialvarezsoft.com" }], "destination": "https://danialvarezsoft.com/$1", "permanent": true }
+  ]
+}
