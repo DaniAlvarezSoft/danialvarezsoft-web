@@ -142,38 +142,59 @@
     <div>
       <h3>QuinIA</h3>
       <span class="tag">MVP in production</span>
-      <p>Installable web app for groups that play La Quiniela (the Spanish football pools) together. It replaces the notebook and the WhatsApp group: the group decides the ticket each week, the admin validates it, it gets stamped at the bar and everyone follows the results on their phone.</p>
+      <p>Installable web app for groups that play La Quiniela (the Spanish football pools) together. It replaces the notebook and the WhatsApp group: the group builds the ticket taking turns or by vote, the admin validates it, it gets stamped at the usual lottery shop and everyone follows the hits live. Designed so nobody is left out because of technology: large text, large buttons and one match per screen.</p>
       <ul>
-        <li>Paper ticket reading with vision AI.</li>
-        <li>AI-generated match analysis.</li>
-        <li>Live results, push notifications and payment tracking for the group.</li>
+        <li>Ticket by turns or by vote, with doubles and triples within the group's rules.</li>
+        <li>Live scores and hits; with the official results, the prize is added to the pot.</li>
+        <li>Fees, payments and pot calculated automatically, with push notifications and payment reminders.</li>
+        <li>AI-generated, indicative analysis of each match; the AI can also fill in the ticket for the group to review.</li>
       </ul>
-      <div class="links"><a href="https://quinia.win" target="_blank" rel="noopener">quinia.win ↗</a></div>
+      <div class="links"><a href="https://quinia.win/conoce" target="_blank" rel="noopener">About QuinIA (Spanish) ↗</a><a href="https://quinia.win" target="_blank" rel="noopener">quinia.win ↗</a></div>
     </div>
     <dl class="sheet">
       <dt>My role</dt><dd>End-to-end product: PRD, roadmap, functional design, development and testing</dd>
-      <dt>AI in the product</dt><dd>Claude API (vision and text generation)</dd>
-      <dt>Type</dt><dd>Installable web app (PWA)</dd>
+      <dt>AI in the product</dt><dd>Claude API (text generation)</dd>
+      <dt>Audience</dt><dd>Groups of friends, colleagues and bar regulars; over 18 only</dd>
+      <dt>Type</dt><dd>Installable web app (PWA): iPhone, Android and desktop, with light and dark themes</dd>
     </dl>
+    <figure class="shots">
+      <div class="shots-row" tabindex="0" role="group" aria-label="QuinIA screenshots">
+        <img src="../img/quinia-pena.webp" width="560" height="1120" loading="lazy" decoding="async" alt="QuinIA screenshot: a group's home screen with the current matchday in play, 3 hits out of 11 finished matches, the next matchday and the previous prize">
+        <img src="../img/quinia-partido.webp" width="560" height="1120" loading="lazy" decoding="async" alt="QuinIA screenshot: filling in the ticket match by match, with the 1, X and 2 buttons and the AI's indicative recommendation">
+        <img src="../img/quinia-directo.webp" width="560" height="1120" loading="lazy" decoding="async" alt="QuinIA screenshot: live matchday with the group's hits and the list of matches with scores and the ticket's prediction">
+      </div>
+      <figcaption>QuinIA screenshots with a sample group (app in Spanish). More at <a href="https://quinia.win/conoce" target="_blank" rel="noopener">quinia.win/conoce</a>.</figcaption>
+    </figure>
   </article>
 
   <article class="project" id="familypoints">
     <div>
       <h3>FamilyPoints</h3>
       <span class="tag">In production</span>
-      <p>Installable web app that turns sharing household chores into a family game: everyone does their tasks, earns points and redeems them for rewards agreed at home.</p>
+      <p>Installable web app that turns sharing household chores into a family game: children do their tasks and earn points, adults approve them, and together they redeem the points for rewards the family decides.</p>
       <ul>
-        <li>Designed so children can use it on their own.</li>
-        <li>Privacy for minors by design.</li>
+        <li>Daily, weekly, monthly or one-off tasks, for one person or by turns; children can also suggest new tasks.</li>
+        <li>Levels and badges that are never lost, no rankings and no points taken away: nobody comes last.</li>
+        <li>Adults approve with one tap, share a weekly family goal and earn points too.</li>
+        <li>Designed so children can use it on their own, with no email or phone of their own.</li>
+        <li>Privacy for minors by design: no ads, no analytics or tracking, and data deletion from Settings.</li>
         <li>Accessibility as a requirement, not an extra.</li>
       </ul>
-      <div class="links"><a href="https://playfamilypoints.com" target="_blank" rel="noopener">playfamilypoints.com ↗</a></div>
+      <div class="links"><a href="https://www.playfamilypoints.com/conoce" target="_blank" rel="noopener">About FamilyPoints (Spanish) ↗</a><a href="https://playfamilypoints.com" target="_blank" rel="noopener">playfamilypoints.com ↗</a></div>
     </div>
     <dl class="sheet">
       <dt>My role</dt><dd>End-to-end product: PRD, functional design, development and testing</dd>
       <dt>Audience</dt><dd>Families with children</dd>
       <dt>Type</dt><dd>Installable web app (PWA)</dd>
     </dl>
+    <figure class="shots">
+      <div class="shots-row" tabindex="0" role="group" aria-label="FamilyPoints screens">
+        <img src="../img/familypoints-hoy.webp" width="573" height="1080" loading="lazy" decoding="async" alt="FamilyPoints home screen for a child: her points, her level, the reward she is saving for and today's tasks with the “I did it!” button">
+        <img src="../img/familypoints-logros.webp" width="573" height="1080" loading="lazy" decoding="async" alt="FamilyPoints achievements screen: level, active days this week and badges earned and still to earn">
+        <img src="../img/familypoints-aprobar.webp" width="573" height="1080" loading="lazy" decoding="async" alt="FamilyPoints screen for an adult: tasks and rewards waiting for approval, the family's weekly goal and each member's points">
+      </div>
+      <figcaption>FamilyPoints screens with a sample family (app in Spanish). More at <a href="https://www.playfamilypoints.com/conoce" target="_blank" rel="noopener">playfamilypoints.com/conoce</a>.</figcaption>
+    </figure>
   </article>
 
   <p class="how"><b>How I build them:</b> specification in a PRD and roadmap, AI-assisted development with Claude Code, review through pull requests, CI/CD, automated tests and functional QA with AI agents.</p>
