@@ -182,3 +182,6 @@ footer .wrap{font-family:var(--mono);font-size:13px}
   .shots img{flex:0 0 46%;width:46%;scroll-snap-align:center;border-width:5px;border-radius:18px}
   .shots figcaption{padding:0 16px}
 }
+.sec-head.long{align-items:start}
+.sec-head.long .intro p{margin:0 0 14px}
+.sec-head.long .intro p:last-child{margin-bottom:0}
